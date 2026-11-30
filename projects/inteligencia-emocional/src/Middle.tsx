@@ -1,5 +1,11 @@
 import React from 'react';
-import {Character} from './art';
+import {Character, SeatedCharacter} from './art';
+import captions from './captions.json';
+import cuts from './cuts.json';
+
+const when = (scene: number, token: string, fallback: number) =>
+  (captions.find(item => item.scene === scene &&
+    item.text.toLocaleLowerCase('pt-BR').replace(/[.,?!:]/g, '') === token)?.start ?? cuts[scene] + fallback) - cuts[scene];
 
 type MiddleProps = {scene: 2 | 3; local: number; beat: number};
 
@@ -24,15 +30,19 @@ function Clock({time, x, y}: {time: number; x: number; y: number}) {
 }
 
 function Message({time}: {time: number}) {
-  const reveal = phase(time, 5.49, 5.94);
-  const finalRead = phase(time, 9.64, 10.51);
+  const message = when(3, 'mensagem', 3);
+  const reveal = phase(time, message, message+.37);
+  const secondRead = when(3, 'necessariamente', 5);
+  const finalRead = phase(time, secondRead, secondRead+.65);
   const x = 281 - 33 * finalRead;
   const y = 163 + 17 * finalRead - 13 * (1 - reveal);
   return <g transform={`translate(${x} ${y}) scale(${0.92 + 0.08 * reveal})`} opacity={reveal}>
     <rect x="9" y="13" width="199" height="99" rx="28" fill="#20103f" opacity=".3"/>
-    <path d="M28 0 H172 Q201 0 201 29 V68 Q201 96 172 96 H49 L25 112 L31 96 H28 Q0 96 0 68 V29 Q0 0 28 0Z" fill="#f5f0ff"/>
-    <path d="M25 15 H176" stroke="#afe3fa" strokeWidth="3" strokeLinecap="round"/>
-    <text x="100" y="63" fill={purple} textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="34" fontWeight="800">Tá bom.</text>
+    <rect width="199" height="96" rx="26" fill="#f5f0ff"/>
+    <rect x="21" y="14" width="16" height="11" rx="3" fill="none" stroke="#705397" strokeWidth="1.5"/>
+    <path d="m22 16 7 5 7-5" fill="none" stroke="#705397" strokeWidth="1.5"/>
+    <text x="44" y="24" fontSize="11" fontWeight="800" fill="#614982">Mensagem</text>
+    <text x="100" y="66" fill={purple} textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="34" fontWeight="800">Tá bom.</text>
   </g>;
 }
 
@@ -92,26 +102,30 @@ function ImpulsePaths({time, strength}: {time: number; strength: number}) {
 }
 
 function Reaction({time, beat}: {time: number; beat: number}) {
-  const tension = phase(time, .22, 2.85) * (1 - phase(time, 7.74, 8.64));
-  const explain = phase(time, 2.53, 2.97) * (1 - phase(time, 6.3, 6.83));
-  const sharp = phase(time, 4.85, 5.24) * (1 - phase(time, 6.41, 6.85));
-  const regret = phase(time, 7.81, 9.24);
+  const reacts = when(2, 'reagir', 1.2);
+  const intense = when(2, 'intensas', 4);
+  const named = when(2, 'sequestro', 7);
+  const tension = phase(time, reacts-.2, reacts+.47) * (1 - phase(time, named, named+.7));
+  const explain = phase(time, intense-.08, intense+.34) * (1 - phase(time, named-.5, named));
+  const sharp = phase(time, reacts-.06, reacts+.26) * (1 - phase(time, reacts+.57, reacts+1.22));
+  const regret = phase(time, named-.4, named+.3);
   const lean = sharp * 19 - regret * 9;
-  const push = tension * .05 + sharp * .06;
   return <>
     <WallLight cool={explain * .57} hot={tension * .5}/>
-    <g transform={`translate(${270 - 270 * (1 + push)} ${460 - 460 * (1 + push)}) scale(${1 + push})`}>
-      <Character x={165 + lean} y={364 - 4 * sharp + 3 * regret} scale={1.39} t={time} kind="host" seated gaze={.82} mood={regret > .45 ? 'doubt' : 'tense'} speaking={sharp > .23} gesture={sharp * (.86 + Math.sin(time * 16) * .15) + .12 * tension}/>
-      <Character x={390 + 14 * sharp} y={366 + 4 * sharp} scale={1.36} t={time + .31} kind="friend" seated flip gaze={.8} mood={sharp > .45 ? 'surprise' : regret > .3 || beat > 3 ? 'sad' : 'doubt'} gesture={.09 * (1 - regret)}/>
-    </g>
-    <ImpulsePaths time={time} strength={explain}/>
+    <SeatedCharacter room={2} roomTime={time} seatX={156 + lean*.45} scale={1.36} t={time} kind="host"
+      gaze={.82} mood={regret > .45 ? 'doubt' : 'tense'} speaking={sharp > .23}
+      gesture={sharp * (.86 + Math.sin(time * 16) * .15) + .12 * tension}/>
+    <SeatedCharacter room={2} roomTime={time} seatX={389 + 5 * sharp} scale={1.34} t={time + .31}
+      kind="friend" flip gaze={.8} mood={sharp > .45 ? 'surprise' : regret > .3 || beat > 3 ? 'sad' : 'doubt'}
+      gesture={.09 * (1 - regret)}/>
+    <ImpulsePaths time={3.1+(time-intense)*1.8} strength={explain}/>
   </>;
 }
 
 function HurryingSender({time, factor}: {time: number; factor: number}) {
-  const progress = phase(time, 11.57, 12.95);
+  const progress = phase(time, .15, 1.4);
   const x = 384 + progress * 50;
-  const stride = phase(time, 11.50, 11.90);
+  const stride = phase(time, .1, .6);
   const y = 459 - Math.abs(Math.sin(time * 9)) * 7 * stride;
   return <g opacity={factor}>
     <defs><clipPath id="middle-hurry-clip"><rect x="304" y="319" width="209" height="330" rx="36"/></clipPath></defs>
@@ -128,10 +142,13 @@ function HurryingSender({time, factor}: {time: number; factor: number}) {
 }
 
 function FeelingAndFact({time}: {time: number}) {
-  const heart = phase(time, 1.79, 2.27);
-  const fact = phase(time, 2.80, 3.21);
-  const mix = phase(time, 2.5, 3.6) * (1 - phase(time, 3.95, 4.29));
-  const exit = 1 - phase(time, 4.48, 5.18);
+  const feeling = when(3, 'sentimentos', 1.2);
+  const evidence = when(3, 'fatos', 2);
+  const message = when(3, 'mensagem', 3);
+  const heart = phase(time, feeling, feeling+.24);
+  const fact = phase(time, evidence, evidence+.20);
+  const mix = phase(time, evidence-.14, evidence+.15) * (1 - phase(time, message-.6, message-.29));
+  const exit = 1 - phase(time, message-.36, message);
   return <g opacity={exit}>
     <g opacity={fact} transform={`translate(${336 - 19 * mix} 223)`}>
       <rect x="-44" y="-44" width="88" height="88" rx="24" fill="#24435f" stroke="#7bc9ed" strokeWidth="2.5"/>
@@ -145,13 +162,14 @@ function FeelingAndFact({time}: {time: number}) {
 }
 
 function Distortion({time, beat}: {time: number; beat: number}) {
-  const firstReading = phase(time, 6.60, 8.17) * (1 - phase(time, 9.28, 9.85));
-  const imagined = phase(time, 7.55, 8.20) * (1 - phase(time, 9.26, 9.76));
-  const explained = phase(time, 11.5, 12.12);
-  const reframe = phase(time, 9.55, 10.61);
-  const hostX = 270 - 8 * firstReading + 4 * reframe;
-  const hostY = 367 - 3 * firstReading + 4 * reframe;
-  const phonePulse = phase(time, 4.82, 5.27) * (1 - phase(time, 5.57, 6.39));
+  const message = when(3, 'mensagem', 3);
+  const dry = when(3, 'seca', 3.8);
+  const caveat = when(3, 'necessariamente', 5.4);
+  const firstReading = phase(time, dry, dry+.30) * (1 - phase(time, caveat, caveat+.43));
+  const imagined = phase(time, dry+.15, dry+.5) * (1 - phase(time, caveat, caveat+.35));
+  const explained = phase(time, caveat+.27, caveat+.67);
+  const reframe = phase(time, caveat+.25, caveat+.83);
+  const phonePulse = phase(time, message-.24, message+.1) * (1 - phase(time, message+.3, message+.7));
   return <>
     <WallLight cool={.44 * firstReading} hot={.72 * firstReading}/>
     <defs>
@@ -163,10 +181,12 @@ function Distortion({time, beat}: {time: number; beat: number}) {
       <path d="M358 407 L370 402 M469 411 L480 415 M364 375 L371 382 M465 373 L459 382" fill="none" stroke={coral} strokeWidth="3" strokeLinecap="round"/>
       <Character x={410} y={457} scale={.76} kind="friend" mood="tense" t={time} gaze={.76} flip gesture={.18}/>
     </g>
-    <HurryingSender factor={explained} time={time}/>
+    <HurryingSender factor={explained} time={time-caveat-.27}/>
     <g clipPath="url(#middle-table-mask)">
-      <circle cx={hostX + 66} cy={hostY + 125} r={29 + phonePulse * 16} fill="none" stroke={cyan} strokeWidth="2" opacity={phonePulse * .75}/>
-      <Character x={hostX} y={hostY} scale={1.18} kind="host" mood={reframe > .5 || beat > 4 ? 'calm' : imagined > .44 ? 'tense' : 'doubt'} t={time} gaze={.92} seated held="phone"/>
+      <SeatedCharacter room={3} roomTime={time} seatX={298 - 4 * firstReading + 3 * reframe}
+        scale={1.20} kind="host" mood={reframe > .5 || beat > 4 ? 'calm' : imagined > .44 ? 'tense' : 'doubt'}
+        t={time} gaze={.92} held="phone"/>
+      <circle cx="351" cy="500" r={29 + phonePulse * 16} fill="none" stroke={cyan} strokeWidth="2" opacity={phonePulse * .55}/>
     </g>
     <g transform={`translate(${415 - Math.sin(time * .7) * 6} ${682 - Math.sin(time * .4) * 4})`}>
       <ellipse cx="5" cy="16" rx="27" ry="8" fill="#311b53" opacity=".33"/>

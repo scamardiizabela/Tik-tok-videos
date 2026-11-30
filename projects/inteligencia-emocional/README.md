@@ -34,7 +34,7 @@ As legendas usam os tempos de palavra registrados pelo ElevenLabs Scribe. A voz 
 python3 scripts/audio.py producao/narracao-original.mp3 producao/alinhamento-elevenlabs.json
 ```
 
-O texto reconstitui os trechos disponíveis, com o gancho aprovado literalmente e os seis blocos na ordem do storyboard. A locução apresenta os conceitos em linguagem cotidiana. O exemplo “Tá bom.” e a pergunta final são texto original do episódio.
+O texto da locução é o roteiro integral enviado por Iza, registrado em `producao/roteiro.json`. O pensamento “Será que talvez eu reagi mal?” e a fala “Fiquei chateada com a mensagem. O que você quis dizer?” entram como complementos visuais da reflexão e da conversa. A mensagem “Tá bom.” aparece na notificação que exemplifica a diferença entre sentimento e fato.
 
 ## Texto para publicação
 

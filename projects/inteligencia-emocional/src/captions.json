@@ -2,954 +2,936 @@
   {
     "text": "Já",
     "start": 0.08,
-    "end": 0.214,
+    "end": 0.21,
     "scene": 0
   },
   {
     "text": "interpretou",
-    "start": 0.238,
-    "end": 0.697,
+    "start": 0.237,
+    "end": 0.732,
     "scene": 0
   },
   {
     "text": "algo",
-    "start": 0.737,
-    "end": 0.855,
+    "start": 0.776,
+    "end": 0.897,
     "scene": 0
   },
   {
     "text": "errado,",
-    "start": 0.871,
-    "end": 1.314,
+    "start": 0.923,
+    "end": 1.497,
     "scene": 0
   },
   {
     "text": "reagiu",
-    "start": 1.377,
-    "end": 1.599,
+    "start": 1.61,
+    "end": 2.01,
     "scene": 0
   },
   {
     "text": "por",
-    "start": 1.638,
-    "end": 1.71,
+    "start": 2.053,
+    "end": 2.141,
     "scene": 0
   },
   {
     "text": "impulso",
-    "start": 1.75,
-    "end": 2.248,
+    "start": 2.184,
+    "end": 2.662,
     "scene": 0
   },
   {
     "text": "e",
-    "start": 2.469,
-    "end": 2.572,
+    "start": 2.689,
+    "end": 2.706,
     "scene": 0
   },
   {
     "text": "só",
-    "start": 2.651,
-    "end": 2.809,
+    "start": 2.741,
+    "end": 2.836,
     "scene": 0
   },
   {
     "text": "depois",
-    "start": 2.857,
-    "end": 3.134,
+    "start": 2.879,
+    "end": 3.158,
     "scene": 0
   },
   {
     "text": "percebeu",
-    "start": 3.174,
-    "end": 3.498,
+    "start": 3.193,
+    "end": 3.497,
     "scene": 0
   },
   {
     "text": "o",
-    "start": 3.514,
-    "end": 3.529,
+    "start": 3.515,
+    "end": 3.532,
     "scene": 0
   },
   {
     "text": "estrago?",
-    "start": 3.561,
-    "end": 4.139,
+    "start": 3.567,
+    "end": 4.105,
     "scene": 0
   },
   {
     "text": "Existe",
-    "start": 4.439,
-    "end": 4.669,
+    "start": 4.437,
+    "end": 4.706,
     "scene": 0
   },
   {
     "text": "uma",
-    "start": 4.684,
-    "end": 4.74,
+    "start": 4.723,
+    "end": 4.784,
     "scene": 0
   },
   {
     "text": "explicação",
-    "start": 4.755,
-    "end": 5.23,
+    "start": 4.801,
+    "end": 5.306,
     "scene": 0
   },
   {
     "text": "para",
-    "start": 5.254,
-    "end": 5.357,
+    "start": 5.331,
+    "end": 5.454,
     "scene": 0
   },
   {
     "text": "isso.",
-    "start": 5.397,
-    "end": 5.713,
+    "start": 5.488,
+    "end": 5.81,
     "scene": 0
   },
   {
+    "text": "Segundo",
+    "start": 6.246,
+    "end": 6.55,
+    "scene": 1
+  },
+  {
     "text": "Daniel",
-    "start": 6.146,
-    "end": 6.451,
+    "start": 6.585,
+    "end": 6.845,
     "scene": 1
   },
   {
     "text": "Goleman",
-    "start": 6.495,
-    "end": 6.852,
+    "start": 6.906,
+    "end": 7.314,
     "scene": 1
   },
   {
     "text": "e",
-    "start": 6.895,
-    "end": 6.912,
+    "start": 7.367,
+    "end": 7.384,
     "scene": 1
   },
   {
     "text": "seus",
-    "start": 6.948,
-    "end": 7.086,
+    "start": 7.427,
+    "end": 7.592,
     "scene": 1
   },
   {
-    "text": "coautores",
-    "start": 7.148,
-    "end": 7.757,
+    "text": "coautores,",
+    "start": 7.644,
+    "end": 8.417,
     "scene": 1
   },
   {
-    "text": "exploram",
-    "start": 7.8,
-    "end": 8.14,
+    "text": "três",
+    "start": 8.599,
+    "end": 8.878,
     "scene": 1
   },
   {
-    "text": "esse",
-    "start": 8.175,
-    "end": 8.279,
+    "text": "erros",
+    "start": 8.964,
+    "end": 9.19,
     "scene": 1
   },
   {
-    "text": "tipo",
-    "start": 8.314,
-    "end": 8.506,
+    "text": "podem",
+    "start": 9.251,
+    "end": 9.442,
     "scene": 1
   },
   {
-    "text": "de",
-    "start": 8.549,
-    "end": 8.627,
+    "text": "comprometer",
+    "start": 9.477,
+    "end": 9.997,
     "scene": 1
   },
   {
-    "text": "reação",
-    "start": 8.714,
-    "end": 9.393,
+    "text": "nossa",
+    "start": 10.032,
+    "end": 10.172,
     "scene": 1
   },
   {
-    "text": "no",
-    "start": 9.637,
-    "end": 9.724,
+    "text": "inteligência",
+    "start": 10.189,
+    "end": 10.632,
     "scene": 1
   },
   {
-    "text": "livro",
-    "start": 9.759,
-    "end": 10.003,
+    "text": "emocional.",
+    "start": 10.658,
+    "end": 11.17,
     "scene": 1
   },
   {
     "text": "O",
-    "start": 10.09,
-    "end": 10.116,
-    "scene": 1
+    "start": 11.547,
+    "end": 11.6,
+    "scene": 2
   },
   {
-    "text": "Poder",
-    "start": 10.203,
-    "end": 10.543,
-    "scene": 1
+    "text": "primeiro",
+    "start": 11.67,
+    "end": 12.211,
+    "scene": 2
   },
   {
-    "text": "da",
-    "start": 10.586,
-    "end": 10.638,
-    "scene": 1
+    "text": "é",
+    "start": 12.299,
+    "end": 12.353,
+    "scene": 2
   },
   {
-    "text": "Inteligência",
-    "start": 10.655,
-    "end": 11.134,
-    "scene": 1
+    "text": "reagir",
+    "start": 12.397,
+    "end": 12.813,
+    "scene": 2
   },
   {
-    "text": "Emocional.",
-    "start": 11.169,
-    "end": 11.77,
-    "scene": 1
+    "text": "sem",
+    "start": 12.928,
+    "end": 13.141,
+    "scene": 2
   },
   {
-    "text": "Primeiro,",
-    "start": 12.151,
-    "end": 12.761,
+    "text": "compreender",
+    "start": 13.185,
+    "end": 13.636,
     "scene": 2
   },
   {
     "text": "o",
-    "start": 12.944,
-    "end": 13.006,
+    "start": 13.654,
+    "end": 13.672,
+    "scene": 2
+  },
+  {
+    "text": "que",
+    "start": 13.69,
+    "end": 13.742,
+    "scene": 2
+  },
+  {
+    "text": "você",
+    "start": 13.769,
+    "end": 13.929,
+    "scene": 2
+  },
+  {
+    "text": "sente.",
+    "start": 14.017,
+    "end": 14.513,
+    "scene": 2
+  },
+  {
+    "text": "Emoções",
+    "start": 14.85,
+    "end": 15.257,
+    "scene": 2
+  },
+  {
+    "text": "intensas",
+    "start": 15.31,
+    "end": 15.841,
+    "scene": 2
+  },
+  {
+    "text": "podem",
+    "start": 16.028,
+    "end": 16.222,
+    "scene": 2
+  },
+  {
+    "text": "prejudicar",
+    "start": 16.249,
+    "end": 16.736,
+    "scene": 2
+  },
+  {
+    "text": "seu",
+    "start": 16.771,
+    "end": 16.842,
+    "scene": 2
+  },
+  {
+    "text": "raciocínio.",
+    "start": 16.869,
+    "end": 17.48,
+    "scene": 2
+  },
+  {
+    "text": "É",
+    "start": 17.772,
+    "end": 17.825,
+    "scene": 2
+  },
+  {
+    "text": "o",
+    "start": 17.86,
+    "end": 17.878,
+    "scene": 2
+  },
+  {
+    "text": "chamado",
+    "start": 17.896,
+    "end": 18.277,
     "scene": 2
   },
   {
     "text": "sequestro",
-    "start": 13.066,
-    "end": 13.677,
+    "start": 18.339,
+    "end": 18.923,
     "scene": 2
   },
   {
     "text": "emocional.",
-    "start": 13.697,
-    "end": 14.339,
+    "start": 18.94,
+    "end": 19.569,
     "scene": 2
   },
   {
-    "text": "Uma",
-    "start": 14.726,
-    "end": 14.828,
-    "scene": 2
+    "text": "O",
+    "start": 19.947,
+    "end": 20.0,
+    "scene": 3
   },
   {
-    "text": "emoção",
-    "start": 14.848,
-    "end": 15.225,
-    "scene": 2
+    "text": "segundo",
+    "start": 20.088,
+    "end": 20.573,
+    "scene": 3
   },
   {
-    "text": "forte",
-    "start": 15.296,
-    "end": 15.764,
-    "scene": 2
-  },
-  {
-    "text": "toma",
-    "start": 15.815,
-    "end": 16.009,
-    "scene": 2
-  },
-  {
-    "text": "conta,",
-    "start": 16.069,
-    "end": 16.619,
-    "scene": 2
-  },
-  {
-    "text": "e",
-    "start": 16.751,
-    "end": 16.813,
-    "scene": 2
-  },
-  {
-    "text": "você",
-    "start": 16.853,
-    "end": 17.027,
-    "scene": 2
-  },
-  {
-    "text": "responde",
-    "start": 17.087,
-    "end": 17.647,
-    "scene": 2
-  },
-  {
-    "text": "antes",
-    "start": 17.718,
-    "end": 18.054,
-    "scene": 2
-  },
-  {
-    "text": "de",
-    "start": 18.074,
-    "end": 18.116,
-    "scene": 2
-  },
-  {
-    "text": "entender",
-    "start": 18.136,
-    "end": 18.492,
-    "scene": 2
-  },
-  {
-    "text": "o",
-    "start": 18.522,
-    "end": 18.543,
-    "scene": 2
-  },
-  {
-    "text": "que",
-    "start": 18.564,
-    "end": 18.624,
-    "scene": 2
-  },
-  {
-    "text": "aconteceu.",
-    "start": 18.645,
-    "end": 19.357,
-    "scene": 2
-  },
-  {
-    "text": "Quando",
-    "start": 19.744,
-    "end": 19.917,
-    "scene": 2
-  },
-  {
-    "text": "a",
-    "start": 19.938,
-    "end": 19.958,
-    "scene": 2
-  },
-  {
-    "text": "cabeça",
-    "start": 19.999,
-    "end": 20.344,
-    "scene": 2
-  },
-  {
-    "text": "esfria,",
-    "start": 20.375,
-    "end": 21.088,
-    "scene": 2
-  },
-  {
-    "text": "vem",
-    "start": 21.159,
-    "end": 21.302,
-    "scene": 2
-  },
-  {
-    "text": "aquele",
-    "start": 21.342,
-    "end": 21.567,
-    "scene": 2
-  },
-  {
-    "text": "pensamento:",
-    "start": 21.597,
-    "end": 22.36,
-    "scene": 2
-  },
-  {
-    "text": "por",
-    "start": 22.645,
-    "end": 22.747,
-    "scene": 2
-  },
-  {
-    "text": "que",
-    "start": 22.798,
-    "end": 22.859,
-    "scene": 2
-  },
-  {
-    "text": "eu",
-    "start": 22.879,
-    "end": 22.93,
-    "scene": 2
-  },
-  {
-    "text": "falei",
-    "start": 22.971,
-    "end": 23.206,
-    "scene": 2
-  },
-  {
-    "text": "isso?",
-    "start": 23.226,
-    "end": 23.765,
-    "scene": 2
-  },
-  {
-    "text": "Segundo,",
-    "start": 24.154,
-    "end": 25.045,
+    "text": "é",
+    "start": 20.759,
+    "end": 20.82,
     "scene": 3
   },
   {
     "text": "confundir",
-    "start": 25.18,
-    "end": 25.777,
+    "start": 20.874,
+    "end": 21.341,
     "scene": 3
   },
   {
-    "text": "o",
-    "start": 25.811,
-    "end": 25.834,
-    "scene": 3
-  },
-  {
-    "text": "que",
-    "start": 25.867,
-    "end": 25.935,
-    "scene": 3
-  },
-  {
-    "text": "você",
-    "start": 25.98,
-    "end": 26.172,
-    "scene": 3
-  },
-  {
-    "text": "sente",
-    "start": 26.273,
-    "end": 26.635,
+    "text": "sentimentos",
+    "start": 21.377,
+    "end": 21.906,
     "scene": 3
   },
   {
     "text": "com",
-    "start": 26.679,
-    "end": 26.792,
+    "start": 21.942,
+    "end": 22.03,
     "scene": 3
   },
   {
-    "text": "o",
-    "start": 26.815,
-    "end": 26.838,
+    "text": "fatos.",
+    "start": 22.084,
+    "end": 22.666,
+    "scene": 3
+  },
+  {
+    "text": "Uma",
+    "start": 22.913,
+    "end": 23.011,
+    "scene": 3
+  },
+  {
+    "text": "mensagem",
+    "start": 23.046,
+    "end": 23.417,
+    "scene": 3
+  },
+  {
+    "text": "seca,",
+    "start": 23.488,
+    "end": 23.796,
+    "scene": 3
+  },
+  {
+    "text": "por",
+    "start": 23.814,
+    "end": 23.911,
+    "scene": 3
+  },
+  {
+    "text": "exemplo,",
+    "start": 23.946,
+    "end": 24.467,
+    "scene": 3
+  },
+  {
+    "text": "não",
+    "start": 24.599,
+    "end": 24.75,
+    "scene": 3
+  },
+  {
+    "text": "significa",
+    "start": 24.777,
+    "end": 25.183,
+    "scene": 3
+  },
+  {
+    "text": "necessariamente",
+    "start": 25.218,
+    "end": 25.863,
     "scene": 3
   },
   {
     "text": "que",
-    "start": 26.872,
-    "end": 26.962,
+    "start": 25.898,
+    "end": 25.951,
     "scene": 3
   },
   {
-    "text": "de",
-    "start": 27.007,
-    "end": 27.075,
+    "text": "alguém",
+    "start": 25.968,
+    "end": 26.136,
     "scene": 3
   },
   {
-    "text": "fato",
-    "start": 27.187,
-    "end": 27.559,
+    "text": "esteja",
+    "start": 26.154,
+    "end": 26.384,
     "scene": 3
   },
   {
-    "text": "aconteceu.",
-    "start": 27.593,
-    "end": 28.394,
-    "scene": 3
-  },
-  {
-    "text": "Você",
-    "start": 28.811,
-    "end": 29.071,
-    "scene": 3
-  },
-  {
-    "text": "lê",
-    "start": 29.183,
-    "end": 29.352,
-    "scene": 3
-  },
-  {
-    "text": "um",
-    "start": 29.431,
-    "end": 29.622,
-    "scene": 3
-  },
-  {
-    "text": "‘tá",
-    "start": 29.736,
-    "end": 29.95,
-    "scene": 3
-  },
-  {
-    "text": "bom’",
-    "start": 30.062,
-    "end": 30.525,
-    "scene": 3
-  },
-  {
-    "text": "e",
-    "start": 30.637,
-    "end": 30.75,
-    "scene": 3
-  },
-  {
-    "text": "pensa:",
-    "start": 30.818,
-    "end": 31.562,
-    "scene": 3
-  },
-  {
-    "text": "ela",
-    "start": 31.732,
-    "end": 31.889,
-    "scene": 3
-  },
-  {
-    "text": "ficou",
-    "start": 31.923,
-    "end": 32.137,
-    "scene": 3
-  },
-  {
-    "text": "brava.",
-    "start": 32.183,
-    "end": 32.86,
-    "scene": 3
-  },
-  {
-    "text": "Mas",
-    "start": 33.435,
-    "end": 33.614,
-    "scene": 3
-  },
-  {
-    "text": "são",
-    "start": 33.648,
-    "end": 33.817,
-    "scene": 3
-  },
-  {
-    "text": "as",
-    "start": 33.851,
-    "end": 33.919,
-    "scene": 3
-  },
-  {
-    "text": "mesmas",
-    "start": 33.987,
-    "end": 34.325,
-    "scene": 3
-  },
-  {
-    "text": "duas",
-    "start": 34.382,
-    "end": 34.573,
-    "scene": 3
-  },
-  {
-    "text": "palavras",
-    "start": 34.641,
-    "end": 35.194,
-    "scene": 3
-  },
-  {
-    "text": "se",
-    "start": 35.216,
-    "end": 35.284,
-    "scene": 3
-  },
-  {
-    "text": "ela",
-    "start": 35.306,
-    "end": 35.419,
-    "scene": 3
-  },
-  {
-    "text": "só",
-    "start": 35.453,
-    "end": 35.543,
-    "scene": 3
-  },
-  {
-    "text": "estiver",
-    "start": 35.577,
-    "end": 35.893,
+    "text": "irritado",
+    "start": 26.401,
+    "end": 26.895,
     "scene": 3
   },
   {
     "text": "com",
-    "start": 35.938,
-    "end": 36.062,
+    "start": 26.931,
+    "end": 27.01,
     "scene": 3
   },
   {
-    "text": "pressa.",
-    "start": 36.141,
-    "end": 36.761,
+    "text": "você.",
+    "start": 27.046,
+    "end": 27.47,
     "scene": 3
   },
   {
-    "text": "Terceiro,",
-    "start": 37.152,
-    "end": 37.989,
+    "text": "O",
+    "start": 27.847,
+    "end": 27.9,
     "scene": 4
   },
   {
-    "text": "esquecer",
-    "start": 38.244,
-    "end": 38.848,
+    "text": "terceiro",
+    "start": 27.971,
+    "end": 28.538,
     "scene": 4
   },
   {
-    "text": "que",
-    "start": 38.89,
-    "end": 38.954,
+    "text": "é",
+    "start": 28.698,
+    "end": 28.759,
     "scene": 4
   },
   {
-    "text": "a",
-    "start": 38.975,
-    "end": 38.996,
-    "scene": 4
-  },
-  {
-    "text": "sua",
-    "start": 39.028,
-    "end": 39.155,
-    "scene": 4
-  },
-  {
-    "text": "emoção",
-    "start": 39.176,
-    "end": 39.706,
-    "scene": 4
-  },
-  {
-    "text": "chega",
-    "start": 39.748,
-    "end": 39.993,
-    "scene": 4
-  },
-  {
-    "text": "nos",
-    "start": 40.034,
-    "end": 40.14,
-    "scene": 4
-  },
-  {
-    "text": "outros.",
-    "start": 40.225,
-    "end": 40.766,
-    "scene": 4
-  },
-  {
-    "text": "Você",
-    "start": 41.105,
-    "end": 41.338,
-    "scene": 4
-  },
-  {
-    "text": "responde",
-    "start": 41.391,
-    "end": 41.751,
-    "scene": 4
-  },
-  {
-    "text": "atravessado,",
-    "start": 41.772,
-    "end": 42.736,
-    "scene": 4
-  },
-  {
-    "text": "a",
-    "start": 42.981,
-    "end": 43.034,
-    "scene": 4
-  },
-  {
-    "text": "outra",
-    "start": 43.108,
-    "end": 43.331,
-    "scene": 4
-  },
-  {
-    "text": "pessoa",
-    "start": 43.362,
-    "end": 43.648,
-    "scene": 4
-  },
-  {
-    "text": "se",
-    "start": 43.68,
-    "end": 43.754,
-    "scene": 4
-  },
-  {
-    "text": "fecha",
-    "start": 43.839,
-    "end": 44.421,
-    "scene": 4
-  },
-  {
-    "text": "e,",
-    "start": 44.708,
-    "end": 44.835,
-    "scene": 4
-  },
-  {
-    "text": "de",
-    "start": 44.857,
-    "end": 44.92,
-    "scene": 4
-  },
-  {
-    "text": "repente,",
-    "start": 44.963,
-    "end": 45.418,
+    "text": "ignorar",
+    "start": 28.821,
+    "end": 29.353,
     "scene": 4
   },
   {
     "text": "o",
-    "start": 45.439,
-    "end": 45.471,
+    "start": 29.397,
+    "end": 29.433,
     "scene": 4
   },
   {
-    "text": "clima",
-    "start": 45.513,
-    "end": 45.736,
+    "text": "contágio",
+    "start": 29.477,
+    "end": 29.965,
     "scene": 4
   },
   {
-    "text": "da",
-    "start": 45.768,
-    "end": 45.863,
+    "text": "emocional.",
+    "start": 29.991,
+    "end": 30.611,
     "scene": 4
   },
   {
-    "text": "sala",
-    "start": 45.926,
-    "end": 46.202,
+    "text": "Sua",
+    "start": 30.947,
+    "end": 31.089,
     "scene": 4
   },
   {
-    "text": "muda.",
-    "start": 46.255,
-    "end": 46.763,
+    "text": "irritação",
+    "start": 31.116,
+    "end": 31.683,
     "scene": 4
   },
   {
-    "text": "Da",
-    "start": 47.148,
-    "end": 47.252,
-    "scene": 5
+    "text": "pode",
+    "start": 31.719,
+    "end": 31.86,
+    "scene": 4
   },
   {
-    "text": "próxima",
-    "start": 47.279,
-    "end": 47.57,
-    "scene": 5
+    "text": "afetar",
+    "start": 31.887,
+    "end": 32.179,
+    "scene": 4
   },
   {
-    "text": "vez,",
-    "start": 47.617,
-    "end": 47.993,
-    "scene": 5
+    "text": "outras",
+    "start": 32.224,
+    "end": 32.419,
+    "scene": 4
   },
   {
-    "text": "faz",
-    "start": 48.048,
-    "end": 48.19,
-    "scene": 5
+    "text": "pessoas,",
+    "start": 32.463,
+    "end": 33.003,
+    "scene": 4
+  },
+  {
+    "text": "criando",
+    "start": 33.136,
+    "end": 33.464,
+    "scene": 4
   },
   {
     "text": "uma",
-    "start": 48.217,
-    "end": 48.311,
+    "start": 33.482,
+    "end": 33.58,
+    "scene": 4
+  },
+  {
+    "text": "reação",
+    "start": 33.615,
+    "end": 34.058,
+    "scene": 4
+  },
+  {
+    "text": "em",
+    "start": 34.093,
+    "end": 34.138,
+    "scene": 4
+  },
+  {
+    "text": "cadeia.",
+    "start": 34.173,
+    "end": 34.669,
+    "scene": 4
+  },
+  {
+    "text": "Mas",
+    "start": 35.048,
+    "end": 35.177,
     "scene": 5
   },
   {
-    "text": "pausa.",
-    "start": 48.405,
-    "end": 48.949,
+    "text": "como",
+    "start": 35.224,
+    "end": 35.363,
     "scene": 5
   },
   {
-    "text": "Que",
-    "start": 49.437,
-    "end": 49.54,
+    "text": "mudar",
+    "start": 35.391,
+    "end": 35.734,
     "scene": 5
   },
   {
-    "text": "parte",
-    "start": 49.633,
-    "end": 49.952,
+    "text": "isso?",
+    "start": 35.79,
+    "end": 36.142,
     "scene": 5
   },
   {
-    "text": "disso",
-    "start": 49.999,
-    "end": 50.196,
+    "text": "Identifique",
+    "start": 36.494,
+    "end": 37.217,
     "scene": 5
   },
   {
-    "text": "aconteceu",
-    "start": 50.215,
-    "end": 50.713,
-    "scene": 5
-  },
-  {
-    "text": "de",
-    "start": 50.76,
-    "end": 50.825,
-    "scene": 5
-  },
-  {
-    "text": "verdade",
-    "start": 50.872,
-    "end": 51.462,
-    "scene": 5
-  },
-  {
-    "text": "e",
-    "start": 51.726,
-    "end": 51.819,
+    "text": "o",
+    "start": 37.236,
+    "end": 37.254,
     "scene": 5
   },
   {
     "text": "que",
-    "start": 51.857,
-    "end": 51.922,
+    "start": 37.282,
+    "end": 37.347,
     "scene": 5
   },
   {
-    "text": "parte",
-    "start": 51.997,
-    "end": 52.223,
+    "text": "está",
+    "start": 37.365,
+    "end": 37.532,
     "scene": 5
   },
   {
-    "text": "eu",
-    "start": 52.241,
-    "end": 52.279,
+    "text": "sentindo",
+    "start": 37.597,
+    "end": 38.228,
     "scene": 5
   },
   {
-    "text": "tô",
-    "start": 52.316,
-    "end": 52.4,
+    "text": "e",
+    "start": 38.423,
+    "end": 38.543,
     "scene": 5
   },
   {
-    "text": "supondo?",
-    "start": 52.475,
-    "end": 53.226,
+    "text": "o",
+    "start": 38.571,
+    "end": 38.589,
+    "scene": 5
+  },
+  {
+    "text": "que",
+    "start": 38.636,
+    "end": 38.719,
+    "scene": 5
+  },
+  {
+    "text": "despertou",
+    "start": 38.765,
+    "end": 39.386,
+    "scene": 5
+  },
+  {
+    "text": "essa",
+    "start": 39.423,
+    "end": 39.535,
+    "scene": 5
+  },
+  {
+    "text": "emoção.",
+    "start": 39.553,
+    "end": 40.091,
+    "scene": 5
+  },
+  {
+    "text": "Questione",
+    "start": 40.443,
+    "end": 41.046,
+    "scene": 5
+  },
+  {
+    "text": "sua",
+    "start": 41.083,
+    "end": 41.176,
+    "scene": 5
+  },
+  {
+    "text": "interpretação,",
+    "start": 41.194,
+    "end": 42.13,
+    "scene": 5
+  },
+  {
+    "text": "considere",
+    "start": 42.251,
+    "end": 42.696,
+    "scene": 5
+  },
+  {
+    "text": "a",
+    "start": 42.715,
+    "end": 42.733,
+    "scene": 5
+  },
+  {
+    "text": "perspectiva",
+    "start": 42.771,
+    "end": 43.345,
+    "scene": 5
+  },
+  {
+    "text": "do",
+    "start": 43.382,
+    "end": 43.437,
+    "scene": 5
+  },
+  {
+    "text": "outro",
+    "start": 43.512,
+    "end": 43.883,
+    "scene": 5
+  },
+  {
+    "text": "e",
+    "start": 44.078,
+    "end": 44.197,
+    "scene": 5
+  },
+  {
+    "text": "expresse",
+    "start": 44.245,
+    "end": 44.698,
+    "scene": 5
+  },
+  {
+    "text": "seu",
+    "start": 44.736,
+    "end": 44.828,
+    "scene": 5
+  },
+  {
+    "text": "desconforto",
+    "start": 44.865,
+    "end": 45.561,
+    "scene": 5
+  },
+  {
+    "text": "sem",
+    "start": 45.598,
+    "end": 45.699,
+    "scene": 5
+  },
+  {
+    "text": "transformar",
+    "start": 45.737,
+    "end": 46.21,
+    "scene": 5
+  },
+  {
+    "text": "a",
+    "start": 46.238,
+    "end": 46.256,
+    "scene": 5
+  },
+  {
+    "text": "conversa",
+    "start": 46.293,
+    "end": 46.729,
+    "scene": 5
+  },
+  {
+    "text": "em",
+    "start": 46.747,
+    "end": 46.793,
+    "scene": 5
+  },
+  {
+    "text": "um",
+    "start": 46.831,
+    "end": 46.877,
+    "scene": 5
+  },
+  {
+    "text": "ataque.",
+    "start": 46.914,
+    "end": 47.563,
+    "scene": 5
+  },
+  {
+    "text": "Inteligência",
+    "start": 47.915,
+    "end": 48.5,
+    "scene": 5
+  },
+  {
+    "text": "emocional",
+    "start": 48.518,
+    "end": 49.112,
+    "scene": 5
+  },
+  {
+    "text": "não",
+    "start": 49.148,
+    "end": 49.26,
+    "scene": 5
+  },
+  {
+    "text": "é",
+    "start": 49.287,
+    "end": 49.306,
+    "scene": 5
+  },
+  {
+    "text": "deixar",
+    "start": 49.334,
+    "end": 49.667,
+    "scene": 5
+  },
+  {
+    "text": "de",
+    "start": 49.705,
+    "end": 49.76,
+    "scene": 5
+  },
+  {
+    "text": "sentir,",
+    "start": 49.807,
+    "end": 50.381,
+    "scene": 5
+  },
+  {
+    "text": "mas",
+    "start": 50.641,
+    "end": 50.771,
+    "scene": 5
+  },
+  {
+    "text": "compreender",
+    "start": 50.827,
+    "end": 51.355,
+    "scene": 5
+  },
+  {
+    "text": "suas",
+    "start": 51.392,
+    "end": 51.522,
+    "scene": 5
+  },
+  {
+    "text": "emoções",
+    "start": 51.568,
+    "end": 52.022,
+    "scene": 5
+  },
+  {
+    "text": "antes",
+    "start": 52.069,
+    "end": 52.254,
+    "scene": 5
+  },
+  {
+    "text": "de",
+    "start": 52.272,
+    "end": 52.328,
+    "scene": 5
+  },
+  {
+    "text": "agir.",
+    "start": 52.365,
+    "end": 52.829,
     "scene": 5
   },
   {
     "text": "E",
-    "start": 53.582,
-    "end": 53.657,
+    "start": 53.088,
+    "end": 53.163,
     "scene": 5
   },
   {
     "text": "você?",
-    "start": 53.723,
-    "end": 54.239,
+    "start": 53.227,
+    "end": 53.718,
     "scene": 5
   },
   {
     "text": "Já",
-    "start": 54.595,
-    "end": 54.699,
+    "start": 54.201,
+    "end": 54.312,
     "scene": 5
   },
   {
-    "text": "respondeu",
-    "start": 54.727,
-    "end": 55.065,
+    "text": "deixou",
+    "start": 54.349,
+    "end": 54.665,
     "scene": 5
   },
   {
-    "text": "no",
-    "start": 55.092,
-    "end": 55.13,
+    "text": "uma",
+    "start": 54.683,
+    "end": 54.804,
     "scene": 5
   },
   {
-    "text": "impulso",
-    "start": 55.149,
-    "end": 55.562,
+    "text": "emoção",
+    "start": 54.831,
+    "end": 55.286,
+    "scene": 5
+  },
+  {
+    "text": "falar",
+    "start": 55.313,
+    "end": 55.499,
+    "scene": 5
+  },
+  {
+    "text": "mais",
+    "start": 55.536,
+    "end": 55.684,
+    "scene": 5
+  },
+  {
+    "text": "alto",
+    "start": 55.759,
+    "end": 56.064,
     "scene": 5
   },
   {
     "text": "e",
-    "start": 55.58,
-    "end": 55.599,
+    "start": 56.286,
+    "end": 56.389,
     "scene": 5
   },
   {
-    "text": "depois",
-    "start": 55.646,
-    "end": 55.89,
+    "text": "se",
+    "start": 56.435,
+    "end": 56.5,
     "scene": 5
   },
   {
-    "text": "pensou:",
-    "start": 55.928,
-    "end": 56.453,
+    "text": "arrependeu",
+    "start": 56.519,
+    "end": 56.936,
     "scene": 5
   },
   {
-    "text": "eu",
-    "start": 56.715,
-    "end": 56.809,
-    "scene": 5
-  },
-  {
-    "text": "podia",
-    "start": 56.847,
-    "end": 57.156,
-    "scene": 5
-  },
-  {
-    "text": "ter",
-    "start": 57.203,
-    "end": 57.316,
-    "scene": 5
-  },
-  {
-    "text": "esperado?",
-    "start": 57.353,
-    "end": 58.038,
+    "text": "depois?",
+    "start": 56.973,
+    "end": 57.603,
     "scene": 5
   },
   {
     "text": "Me",
-    "start": 58.394,
-    "end": 58.488,
+    "start": 58.16,
+    "end": 58.261,
     "scene": 5
   },
   {
     "text": "conta",
-    "start": 58.535,
-    "end": 58.732,
+    "start": 58.335,
+    "end": 58.66,
     "scene": 5
   },
   {
     "text": "nos",
-    "start": 58.76,
-    "end": 58.825,
+    "start": 58.688,
+    "end": 58.771,
     "scene": 5
   },
   {
     "text": "comentários.",
-    "start": 58.863,
+    "start": 58.818,
     "end": 59.708,
     "scene": 5
   }

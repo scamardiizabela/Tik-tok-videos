@@ -27,3 +27,13 @@ Render em 1080 × 1920, 30 fps. A direção inspecionou amostras de cada segundo
 | Transformação | 8,6 |
 
 Sem bloqueios visuais observados. A cena de sequestro volta deliberadamente ao sofá da abertura e muda de plano para mostrar o instante da reação e a consequência. O arquivo exportado tem 1.800 quadros e 60,000 s de imagem e áudio.
+
+## Ajuste solicitado por Iza
+
+Os personagens sentados agora acompanham a perspectiva do sofá e da cadeira. O rig usa a posição do assento e do piso para manter quadril e pés apoiados durante o movimento da câmera. A chegada do terceiro personagem foi reposicionada para abrir espaço entre os rostos.
+
+Na leitura da mensagem, “Tá bom.” aparece em uma notificação. Na reflexão, a cartela foi substituída por um pensamento em forma de nuvem com a pergunta “Será que talvez eu reagi mal?”. A pergunta entra durante a reflexão e cede espaço para o encerramento.
+
+## Nova montagem com roteiro integral
+
+A narração foi refeita com o texto enviado por Iza. A montagem mantém a identidade Tall Tale 3D e distribui os seis blocos de acordo com a nova fala. A aplicação mostra a narradora nomeando o que sente, revendo sua interpretação e voltando à conversa para perguntar o que a outra pessoa quis dizer. A fala desse exemplo é exibida na cena. O pensamento aparece durante a reflexão, e o texto “Tá bom.” aparece em uma notificação.

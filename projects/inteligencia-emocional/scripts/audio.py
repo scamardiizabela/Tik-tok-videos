@@ -9,8 +9,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLE_RATE = 48000
-CUTS = [0, 6, 12, 24, 37, 47, 60]
-START_WORDS = ["Já", "Daniel", "Primeiro,", "Segundo,", "Terceiro,", "Da"]
+CUTS = json.loads((ROOT / "src/cuts.json").read_text())
+STARTS = [("já", "interpretou"), ("segundo", "daniel"), ("o", "primeiro"), ("o", "segundo"), ("o", "terceiro"), ("mas", "como")]
 N = SAMPLE_RATE * CUTS[-1]
 
 
@@ -31,8 +31,9 @@ def write_mp3(name, audio, kbps=112):
 def edit_voice(source, words):
     indexes = []
     cursor = 0
-    for token in START_WORDS:
-        cursor = next(i for i in range(cursor, len(words)) if words[i]["text"] == token)
+    normalized = [word["text"].lower().strip(".,?!:‘’") for word in words]
+    for first, second in STARTS:
+        cursor = next(i for i in range(cursor, len(words)-1) if normalized[i:i+2] == [first, second])
         indexes.append(cursor)
         cursor += 1
     indexes.append(len(words))
@@ -57,7 +58,7 @@ def edit_voice(source, words):
         samples[-fade_length:] *= np.linspace(1, 0, fade_length, dtype=np.float32)
         offset = CUTS[scene] + lead
         dest = round(offset * SAMPLE_RATE)
-        end_frame = CUTS[scene + 1] * SAMPLE_RATE
+        end_frame = round(CUTS[scene + 1] * SAMPLE_RATE)
         samples = samples[:end_frame - dest]
         voice[dest:dest + len(samples)] = samples
         for word in segment:
@@ -112,10 +113,10 @@ def synthesize(voice, cue_times):
             place(music, at + 0.13, pluck(chord[2]+12, 1.0, .6), .018, .5)
 
     for scene, word, note in [
-        (0, "reagiu", 48), (1, "goleman", 76), (1, "livro", 72),
-        (2, "responde", 46), (2, "esfria", 69), (3, "lê", 78),
-        (3, "pressa", 66), (4, "fecha", 52), (4, "muda", 63),
-        (5, "pausa", 72), (5, "comentários", 76),
+        (0, "reagiu", 48), (1, "goleman", 76), (1, "coautores", 72),
+        (2, "reagir", 46), (2, "sequestro", 69), (3, "mensagem", 78),
+        (3, "necessariamente", 66), (4, "afetar", 52), (4, "cadeia", 63),
+        (5, "identifique", 72), (5, "perspectiva", 67), (5, "comentários", 76),
     ]:
         if (scene, word) in cue_times:
             place(effects, cue_times[scene, word], pluck(note, .32), .085, -.17 if scene % 2 else .17)

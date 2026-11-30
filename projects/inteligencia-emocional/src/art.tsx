@@ -9,12 +9,15 @@ const noir = '#302a3b';
 const plate = ['estudio','biblioteca','sala','copa','entrada','janela'];
 const colors = [['#302064','#160c33'],['#33246c','#1c1240'],['#492879','#24113b'],['#3d2c75','#261850'],['#34246c','#210e3c'],['#4c2e73','#211136']];
 
-export function Room({scene,t}: {scene:number;t:number}) {
+function roomCamera(scene: number, t: number) {
   const drift = Math.sin(t * .7 + scene) * 7;
-  const span = [6,6,12,13,10,13][scene];
+  const push = ease(t / [6,6,12,13,10,13][scene]);
+  return {drift, push, scale: 1.055 + .045 * push, vertical: Math.cos(t * .45) * 4};
+}
+
+export function Room({scene,t}: {scene:number;t:number}) {
   const [wall, floor] = colors[scene];
-  const push = ease(t / span);
-  const scale = 1.055 + .045 * push;
+  const {drift, push, scale, vertical} = roomCamera(scene, t);
   const foreground = Math.sin(t * .72 + scene) * 13;
   return <>
     <defs>
@@ -23,7 +26,7 @@ export function Room({scene,t}: {scene:number;t:number}) {
       <radialGradient id="room-light"><stop stopColor={scene === 2 ? '#ff6e60' : '#ffd18c'} stopOpacity=".34"/><stop offset="1" stopColor="#ffad86" stopOpacity="0"/></radialGradient>
     </defs>
     <rect width="540" height="960" fill="url(#room-under)"/>
-    <g transform={`translate(${270 + drift} ${480 + Math.cos(t *.45)*4}) scale(${scale}) translate(-270 -480)`}>
+    <g transform={`translate(${270 + drift} ${480 + vertical}) scale(${scale}) translate(-270 -480)`}>
       <image href={staticFile(`sets/${plate[scene]}.webp`)} x="0" y="0" width="540" height="960" preserveAspectRatio="xMidYMid slice"/>
     </g>
     <ellipse cx={120 + drift * 2} cy={530 - 32 * push} rx="340" ry="470" fill="url(#room-light)" opacity={.27 + .11 * Math.sin(t *.85)}/>
@@ -45,7 +48,7 @@ export function Room({scene,t}: {scene:number;t:number}) {
 
 export type Mood = 'talk'|'tense'|'doubt'|'calm'|'sad'|'surprise';
 export type Kind = 'host'|'friend'|'guest'|'goleman';
-export type ActorProps = {x:number;y:number;scale?:number;flip?:boolean;kind?:Kind;mood?:Mood;t:number;speaking?:boolean;gesture?:number;seated?:boolean;gaze?:number;held?:'book'|'cup'|'phone'; step?:number;reach?:number;phoneTurn?:number;mouthOpen?:number};
+export type ActorProps = {x:number;y:number;scale?:number;flip?:boolean;kind?:Kind;mood?:Mood;t:number;speaking?:boolean;gesture?:number;seated?:boolean;gaze?:number;held?:'book'|'cup'|'phone'; step?:number;reach?:number;phoneTurn?:number;mouthOpen?:number;foot?:number};
 
 const brows: Record<Mood,[string,string]> = {
   talk:['M-42 -26 Q-32 -40 -18 -30','M15 -32 Q29 -44 43 -28'],
@@ -60,7 +63,7 @@ const mouth:Record<Mood,string> = {
   calm:'M-14 30 Q1 39 15 27',sad:'M-12 35 Q0 23 13 35',surprise:'M-7 31 Q1 22 10 31 Q11 42 0 42 Q-10 41 -7 31Z'
 };
 
-export function Character({x,y,scale=1,flip=false,kind='host',mood='calm',t,speaking=false,gesture=0,seated=false,gaze=0,held,step=0,reach=0,phoneTurn=0,mouthOpen}:ActorProps) {
+export function Character({x,y,scale=1,flip=false,kind='host',mood='calm',t,speaking=false,gesture=0,seated=false,gaze=0,held,step=0,reach=0,phoneTurn=0,mouthOpen,foot=seated?240:258}:ActorProps) {
   const breathe = Math.sin(t * 2.2) * 2;
   const activeGesture = clamp(gesture,-1,1);
   const rhythm = Math.sin(t*5.6 + .5);
@@ -73,13 +76,12 @@ export function Character({x,y,scale=1,flip=false,kind='host',mood='calm',t,spea
   const tilt = (mood === 'doubt' ? -9 : mood === 'tense' ? 5 : mood === 'sad' ? -6 : 0) + Math.sin(t*2.4)*2;
   const phoneme = 2 + 15 * (mouthOpen ?? Math.pow(Math.abs(Math.sin(t * 22) * Math.cos(t * 13.9)), .68));
   const [left,right] = brows[mood];
-  const foot = seated ? 240 : 258;
   return <g transform={`translate(${x} ${y}) scale(${scale})`}>
-    <ellipse cx={seated?22:0} cy={foot+4} rx={seated?51:48} ry="7" opacity=".14" fill="#14081e"/>
+    <ellipse cx={seated?(flip?-38:38):0} cy={foot+2} rx={seated?38:48} ry="5" opacity=".21" fill="#14081e"/>
     <g transform={`scale(${flip?-1:1} 1)`} stroke={ink} strokeLinecap="round" strokeLinejoin="round">
       <g strokeWidth="7" fill="none">
-        <path d={seated?'M-20 145 24 177 15 237 33 240':`M-15 148 ${-24 + walking*15} 207 ${-30 + walking*31} 253 ${-18 + walking*31} 258`}/>
-        <path d={seated?'M10 145 52 176 47 236 65 240':`M14 148 ${22 - walking*16} 210 ${25 - walking*31} 253 ${40 - walking*31} 258`}/>
+        <path d={seated?`M-20 145 24 177 15 ${foot-2} 33 ${foot}`:`M-15 148 ${-24 + walking*15} 207 ${-30 + walking*31} 253 ${-18 + walking*31} 258`}/>
+        <path d={seated?`M10 145 52 176 47 ${foot-2} 65 ${foot}`:`M14 148 ${22 - walking*16} 210 ${25 - walking*31} 253 ${40 - walking*31} 258`}/>
       </g>
       <path d={seated?'M-16 59 Q1 53 17 63 L34 145 Q9 159 -28 150Z':'M-15 58 Q0 51 17 59 L35 150 Q1 164 -33 150Z'} fill={kind==='goleman'?'#c7c4d2':'#d5d2df'} strokeWidth="5.5"/>
       <path d={seated?'M-15 76 -53 125 -16 164':'M-15 76 -48 124 -19 140'} fill="none" strokeWidth="6.4"/>
@@ -110,4 +112,24 @@ export function Character({x,y,scale=1,flip=false,kind='host',mood='calm',t,spea
       </g>
     </g>
   </g>;
+}
+
+type SeatProps = Omit<ActorProps, 'x' | 'y' | 'seated' | 'foot'> & {
+  room: 2 | 3;
+  roomTime: number;
+  seatX: number;
+};
+
+export function SeatedCharacter({room, roomTime, seatX, scale = 1, ...actor}: SeatProps) {
+  const camera = roomCamera(room, roomTime);
+  const seat = room === 3 ? 536 : 554;
+  const floor = room === 3 ? 624 : 713;
+  const x = 270 + camera.drift + (seatX - 270) * camera.scale;
+  const y = 480 + camera.vertical + (seat - 480) * camera.scale;
+  const actorScale = scale * camera.scale;
+  return <>
+    <ellipse cx={x} cy={y + 2} rx={29 * actorScale} ry={6 * actorScale} fill="#271632" opacity=".26"/>
+    <Character {...actor} x={x} y={y - 148 * actorScale} scale={actorScale}
+      seated foot={148 + (floor - seat) / scale}/>
+  </>;
 }
