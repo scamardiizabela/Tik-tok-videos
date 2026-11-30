@@ -66,3 +66,7 @@ O padrão desta série não se aplica automaticamente a outros projetos da usuá
 ## Prompt base reutilizável
 Crie um episódio vertical de beleza/autocuidado para TikTok usando a referência visual desta pasta. Preserve personagens 2D simples, alongados, coloridos e com contorno escuro; cenários ilustrados em camadas com volume; estética de jogo de plataforma em vista lateral; ações e interações que expliquem a narrativa; enquadramentos abertos e aproximações; legendas curtas e legíveis. Adapte cenário e objetos ao tema, mantenha consistência entre cenas e episódios, e crie elementos originais. Não use slides editoriais como substituto. Consulte as decisões e restrições do IA_MEMORY.md antes da produção.
 
+
+## Episódio de inteligência emocional
+
+APROVADO para este episódio: identidade Tall Tale 3D com narradora recorrente em cinza, personagens-palito 2D, iluminação em roxo, ciano e coral e Daniel Goleman como caricatura na apresentação do livro. Os quadros aprovados e a produção ficam em [projects/inteligencia-emocional](projects/inteligencia-emocional/). A identidade deste episódio segue a referência específica aprovada para ele.

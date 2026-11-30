@@ -1,0 +1,47 @@
+{
+  "titulo": "Três erros da inteligência emocional",
+  "formato": "vertical 9:16",
+  "idioma": "pt-BR",
+  "fontes": [
+    "https://store.hbr.org/product/primal-leadership-with-a-new-preface-by-the-authors-unleashing-the-power-of-emotional-intelligence/16558",
+    "https://hbr.org/2001/12/primal-leadership-the-hidden-driver-of-great-performance"
+  ],
+  "blocos": [
+    {
+      "nome": "Identificação",
+      "de": 0,
+      "ate": 6,
+      "narracao": "Já interpretou algo errado, reagiu por impulso e só depois percebeu o estrago? Existe uma explicação para isso."
+    },
+    {
+      "nome": "Contextualização",
+      "de": 6,
+      "ate": 12,
+      "narracao": "Daniel Goleman e seus coautores exploram esse tipo de reação no livro O Poder da Inteligência Emocional."
+    },
+    {
+      "nome": "Sequestro emocional",
+      "de": 12,
+      "ate": 24,
+      "narracao": "Primeiro, o sequestro emocional. Uma emoção forte toma conta, e você responde antes de entender o que aconteceu. Quando a cabeça esfria, vem aquele pensamento: por que eu falei isso?"
+    },
+    {
+      "nome": "Distorção da realidade",
+      "de": 24,
+      "ate": 37,
+      "narracao": "Segundo, confundir o que você sente com o que de fato aconteceu. Você lê um ‘tá bom’ e pensa: ela ficou brava. Mas são as mesmas duas palavras se ela só estiver com pressa."
+    },
+    {
+      "nome": "Contágio emocional",
+      "de": 37,
+      "ate": 47,
+      "narracao": "Terceiro, esquecer que a sua emoção chega nos outros. Você responde atravessado, a outra pessoa se fecha e, de repente, o clima da sala muda."
+    },
+    {
+      "nome": "Transformação",
+      "de": 47,
+      "ate": 60,
+      "narracao": "Da próxima vez, faz uma pausa. Que parte disso aconteceu de verdade e que parte eu tô supondo? E você? Já respondeu no impulso e depois pensou: eu podia ter esperado? Me conta nos comentários."
+    }
+  ]
+}

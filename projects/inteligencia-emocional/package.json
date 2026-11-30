@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.429",
+    "@types/react": "19.1.9",
+    "@types/react-dom": "19.1.7",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.429",
+    "typescript": "5.7.3"
+  },
+  "name": "tiktok-inteligencia-emocional",
+  "scripts": {
+    "render": "remotion render src/index.tsx InteligenciaEmocional renders/tres-erros-inteligencia-emocional.mp4",
+    "studio": "remotion studio src/index.tsx",
+    "check": "tsc --noEmit"
+  },
+  "version": "1.0.0"
+}
